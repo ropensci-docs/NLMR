@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "393ed912f39706500d38e49e604288d25ce3f5e7",
+    "author": "jn <tupiszakaczki@gmail.com>",
+    "time": "2026-12-11T09:11:04Z",
+    "files": 1,
+    "merge": false,
+    "message": "tries simplifies citation\n"
+  },
+  "repo": "https://github.com/ropensci/NLMR",
+  "pkg": "NLMR",
+  "time": "2026-12-11T10:39:54Z"
+}
